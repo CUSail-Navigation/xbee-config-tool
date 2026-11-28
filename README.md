@@ -1,4 +1,4 @@
-Years of experience has taught us that the 900MHz Xbee support with XCTU is inconsistent. The specific issue has to do with the Xbee Explorer modules - it is both unsolved and well-documented online. My best guess is that the modules mess with the firmware on the Xbees under some very specific (and unknown) condition. Xbee modules themselves are great for our use case and very flexible, it's just XCTU and the explorer module that are behaving poorly.
+Years of experience has taught us that the 900MHz Xbee support with XCTU is inconsistent. The specific issue has to do with the Xbee Explorer modules - it is both unsolved and well-documented online. Xbee modules themselves are great for our use case and very flexible, it's just XCTU and the explorer module that are behaving poorly.
 
 Instead of solving it directly (...we tried), this is a microcontroller-based tool for configuring 900MHz Xbees, which bypasses the Explorer module entirely. To be clear, this is designed to work with the **Digi XBee-PRO 900HP RF Module** specifically, the ones without the black chip (microcontroller) on them. 
 
@@ -19,5 +19,4 @@ INTENDED (CRITICAL) FUNCTIONALITY:
 FEATURES I MIGHT ADD OR MIGHT NOT IDK:
 1. Keyboard+mouse support through USB (should be very easy but idk)
 2. Status LEDs throughout
-3. (As mentioned before) overvoltage/overcurrent protection
-4. Ability to save profiles locally (also should be easy)
+3. Ability to save profiles locally (also should be easy)

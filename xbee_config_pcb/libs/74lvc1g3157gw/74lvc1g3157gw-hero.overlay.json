@@ -1,0 +1,216 @@
+{
+  "spec": "adom-hero 1.4",
+  "mpn": "74LVC1G3157GW",
+  "kind": "component + footprint reference art",
+  "board_use": false,
+  "plane_z_mm": -0.02,
+  "units": "metre",
+  "upAxis": "Z",
+  "layers": {
+    "pad_outlines": {
+      "material": "Footprint pads - teal dashed outlines - 50 percent opacity",
+      "rgba": [
+        0.0,
+        0.902,
+        0.863,
+        0.5
+      ],
+      "pads": 6,
+      "span_mm": 2.7,
+      "dash_mm": 0.12,
+      "gap_mm": 0.072,
+      "pad_stroke_mm": 0.03
+    },
+    "silkscreen": {
+      "material": "Silkscreen reference lines - 30 percent opacity",
+      "rgba": [
+        0.92,
+        0.96,
+        1.0,
+        0.3
+      ],
+      "footprint_items": 7,
+      "pin1": {
+        "source": "footprint silkscreen",
+        "pad": "1"
+      }
+    },
+    "signal_names": {
+      "material": "Signal names - 50 percent opacity",
+      "rgba": [
+        0.92,
+        0.96,
+        1.0,
+        0.5
+      ],
+      "font": "DejaVu Sans Mono",
+      "labels": 6,
+      "sides": "top + mirrored underside (single-sided)",
+      "fallback_to_pad_number": 0
+    }
+  },
+  "align": {
+    "ok": true,
+    "centre_offset_mm": 0.0,
+    "tolerance_mm": 0.25,
+    "orientation_flipped": false,
+    "contacts_bbox_mm": [
+      -1.05,
+      1.05,
+      -0.762,
+      0.762
+    ],
+    "pads_bbox_mm": [
+      -1.35,
+      1.35,
+      -0.825,
+      0.825
+    ],
+    "seating_z_mm": -0.0
+  },
+  "sources": {
+    "glb": "74lvc1g3157gw-etched.glb",
+    "glb_sha256": "7c24bc6788f0844717739e64aad2c948ef05538956aca64e2b855d18dad5c04b",
+    "footprint": "74lvc1g3157gw.kicad_mod",
+    "footprint_sha256": "0659d885e00b786968c3ba29152b808777240a91c1fb49ab8d814eb03530115c",
+    "pins": "page.json component.pins",
+    "pins_sha256": "340ef3822b91fd77a90b72d8f22fc174381017146aaa3613f0420a354109f3bb"
+  },
+  "generator": "adom-wiki 1.8.22 (component_hero)",
+  "labels": [
+    {
+      "pad": "1",
+      "text": "Y1",
+      "x": -1.45,
+      "y": -0.65,
+      "align": "right",
+      "vertical": false,
+      "h": 0.325
+    },
+    {
+      "pad": "2",
+      "text": "GND",
+      "x": -1.45,
+      "y": 0.0,
+      "align": "right",
+      "vertical": false,
+      "h": 0.325
+    },
+    {
+      "pad": "3",
+      "text": "Y0",
+      "x": -1.45,
+      "y": 0.65,
+      "align": "right",
+      "vertical": false,
+      "h": 0.325
+    },
+    {
+      "pad": "4",
+      "text": "Z",
+      "x": 1.45,
+      "y": 0.65,
+      "align": "left",
+      "vertical": false,
+      "h": 0.325
+    },
+    {
+      "pad": "5",
+      "text": "VCC",
+      "x": 1.45,
+      "y": 0.0,
+      "align": "left",
+      "vertical": false,
+      "h": 0.325
+    },
+    {
+      "pad": "6",
+      "text": "S",
+      "x": 1.45,
+      "y": -0.65,
+      "align": "left",
+      "vertical": false,
+      "h": 0.325
+    }
+  ],
+  "pads": [
+    {
+      "number": "1",
+      "shape": "roundrect",
+      "center_mm": [
+        -0.8375,
+        -0.65
+      ],
+      "size_mm": [
+        1.025,
+        0.35
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "2",
+      "shape": "roundrect",
+      "center_mm": [
+        -0.8375,
+        0.0
+      ],
+      "size_mm": [
+        1.025,
+        0.35
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "3",
+      "shape": "roundrect",
+      "center_mm": [
+        -0.8375,
+        0.65
+      ],
+      "size_mm": [
+        1.025,
+        0.35
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "4",
+      "shape": "roundrect",
+      "center_mm": [
+        0.8375,
+        0.65
+      ],
+      "size_mm": [
+        1.025,
+        0.35
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "5",
+      "shape": "roundrect",
+      "center_mm": [
+        0.8375,
+        0.0
+      ],
+      "size_mm": [
+        1.025,
+        0.35
+      ],
+      "rot": 0.0
+    },
+    {
+      "number": "6",
+      "shape": "roundrect",
+      "center_mm": [
+        0.8375,
+        -0.65
+      ],
+      "size_mm": [
+        1.025,
+        0.35
+      ],
+      "rot": 0.0
+    }
+  ]
+}

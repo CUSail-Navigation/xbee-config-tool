@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "type": "component",
+  "slug": "74lvc1g3157gw",
+  "title": "74LVC1G3157GW",
+  "brief": "Nexperia Analog Switches, Multiplexers, SOT-363. Pinout extracted from the datasheet, KiCad symbol/footprint/3D.",
+  "version": "0.1.2",
+  "license": "CC-BY-SA-4.0",
+  "tags": [
+    "component",
+    "interface",
+    "74lvc1g3157gw"
+  ],
+  "component": {
+    "mpn": "74LVC1G3157GW",
+    "manufacturer": "Nexperia",
+    "package": "SOT-363",
+    "pin_count": 6,
+    "category": "Interface",
+    "subcategory": "Analog Switches, Multiplexers",
+    "datasheet": "https://assets.nexperia.com/documents/data-sheet/74LVC1G3157GW.pdf",
+    "parts": {
+      "symbol": "74lvc1g3157gw.kicad_sym",
+      "footprint": "74lvc1g3157gw.kicad_mod",
+      "model_3d": "74lvc1g3157gw-hero.glb",
+      "model_3d_plain": "74lvc1g3157gw.glb",
+      "model_3d_step": "74lvc1g3157gw-etched.step",
+      "model_3d_step_plain": "74lvc1g3157gw.step",
+      "lbr": "74lvc1g3157gw.lbr"
+    },
+    "distributor_links": {},
+    "pins": [
+      {
+        "number": "1",
+        "name": "Y1",
+        "type": "bidirectional",
+        "description": "Independent analog switch input/output terminal Y1. Connected to Z when select input S = HIGH. Bidirectional analog signal path with typical Ron of 6-7.5 Ω."
+      },
+      {
+        "number": "2",
+        "name": "GND",
+        "type": "power_in",
+        "description": "Ground reference (0 V)."
+      },
+      {
+        "number": "3",
+        "name": "Y0",
+        "type": "bidirectional",
+        "description": "Independent analog switch input/output terminal Y0. Connected to Z when select input S = LOW. Bidirectional analog signal path with typical Ron of 6-7.5 Ω."
+      },
+      {
+        "number": "4",
+        "name": "Z",
+        "type": "bidirectional",
+        "description": "Common analog switch input/output terminal. Routed to Y0 (S=L) or Y1 (S=H). Supports break-before-make switching and up to 32 mA continuous switch current."
+      },
+      {
+        "number": "5",
+        "name": "VCC",
+        "type": "power_in",
+        "description": "Supply voltage input. Operating range 1.65 V to 5.5 V; absolute max 6.5 V."
+      },
+      {
+        "number": "6",
+        "name": "S",
+        "type": "input",
+        "description": "Digital select input with Schmitt-trigger action. S=LOW selects the Y0-Z channel; S=HIGH selects the Y1-Z channel. Overvoltage tolerant to 5.5 V regardless of VCC."
+      }
+    ],
+    "provenance": {
+      "extractor": "ds2sf",
+      "datasheet": {
+        "url": "https://assets.nexperia.com/documents/data-sheet/74LVC1G3157GW.pdf",
+        "pages": 22,
+        "sha256": "09eb80009f0ee4f8",
+        "source_tier": "mfr"
+      },
+      "cad": "KiCad official (CC-BY-SA 4.0)",
+      "pins": {
+        "total": 6,
+        "described": 6,
+        "cites_pages": true,
+        "refuses_to_fabricate": true
+      }
+    },
+    "viewers": {
+      "symbol": "viewers/symbol.html",
+      "footprint": "viewers/footprint.html"
+    },
+    "logic": {
+      "family_id": "74LVC1G3157",
+      "logic_family": "74LVC",
+      "function_code": "1G3157",
+      "function_class": "AnalogSwitch",
+      "function_name": "1-gate variant of Single SPDT Analog Switch (2:1 Mux/Demux) (3157)",
+      "manufacturer": null,
+      "is_specialty": false
+    },
+    "models_3d": [
+      {
+        "file": "74lvc1g3157gw.step",
+        "role": "plain",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          2.1,
+          2,
+          1.1
+        ],
+        "zmin_mm": 0,
+        "centre_offset_mm": 0,
+        "footprint_binding": "identity",
+        "sha256": "045cc95e18ee7a13d1623c3ce6604fc833049bdb4f952f68c26e3c5767d122e4",
+        "checked": "2026-10-07",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      },
+      {
+        "file": "74lvc1g3157gw-etched.step",
+        "role": "eda",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          2.1,
+          2,
+          1.1
+        ],
+        "zmin_mm": 0,
+        "centre_offset_mm": 0,
+        "footprint_binding": "identity",
+        "sha256": "62abe9ddcc54ad49fbddc300a053a8c8f6252496f2064b51957ea457fa725497",
+        "checked": "2026-11-12",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      }
+    ]
+  },
+  "metadata": {
+    "specs": {
+      "Manufacturer": "Nexperia",
+      "Package": "SOT-363",
+      "Category": "Interface",
+      "Pins": "6"
+    }
+  },
+  "sections": [
+    "hero",
+    "viewers",
+    "readme",
+    "breadcrumbs",
+    "info"
+  ],
+  "discovery_triggers": [
+    "74lvc1g3157gw"
+  ],
+  "discovery_pitch": "74LVC1G3157GW (Nexperia) component page with datasheet-verified CAD.",
+  "author": {
+    "name": "Ray"
+  },
+  "dependencies": {},
+  "hero": {
+    "type": "image",
+    "path": "docs/hero.png"
+  },
+  "files": [
+    "page.json",
+    "README.md",
+    "74lvc1g3157gw.kicad_sym",
+    "74lvc1g3157gw.kicad_mod",
+    "74lvc1g3157gw.glb",
+    "74lvc1g3157gw.step",
+    "74lvc1g3157gw.lbr",
+    "docs/hero.png",
+    "docs/74lvc1g3157gw-datasheet.pdf",
+    "viewers/symbol.html",
+    "viewers/footprint.html",
+    "74lvc1g3157gw-etched.step",
+    "74lvc1g3157gw-etched.glb",
+    "74lvc1g3157gw-hero.glb",
+    "74lvc1g3157gw-hero.overlay.json"
+  ],
+  "visibility": "public",
+  "updated_at": "2026-09-24T15:12:54.692Z",
+  "description": "Nexperia Analog Switches, Multiplexers, SOT-363. Datasheet-verified pinout, KiCad symbol/footprint/3D.",
+  "org": "adom"
+}
