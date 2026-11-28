@@ -11,8 +11,6 @@ Here is a parts list:
 
 The Zero 2 W has GPIO so it can read/write to the Xbee. I use it over a Pico because the random display I found only has HDMI, I'd rather use it than spend like $40 on a Pico-compatible display. The box is my first time using 3D modeling software so that's why it's kind of bad. 
 
-I thought of using a battery, but opted instead to have a wall-plug so we don't need to deal with charging. **Make sure to use a 5V wall plug, ideally >3A.** I'm not putting overvoltage protection because I'm lazy and this is not that serious of a project; less than 5V won't properly power the system, greater than 5V will fry everything (except possibly the Xbees). Currents below 3A might be fine but I won't test it, so call it undefined behavior. 
-
 INTENDED (CRITICAL) FUNCTIONALITY:
 1. Ability to configure all Xbee functions, identically to how it's done on XCTU.
 2. A 'quick-pair' button for pairing 2 Xbees (if you want to pair more than 2, just do it manually)
